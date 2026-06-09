@@ -3,6 +3,7 @@ OBJ/
 Listings/
 *.axf
 *.hex
+!firmware/WHEELTEC.hex
 *.o
 *.crf
 *.d

@@ -24,6 +24,7 @@ STM32/Keil project for a WHEELTEC L150Pro smart car. This version keeps the fact
 - CCD motion control: `BALANCE/balance.c`
 - CCD parameters: `BALANCE/system.c`
 - Behavioral tests: `tests/test_ccd_dashed_line.py`
+- Prebuilt stable firmware: `firmware/WHEELTEC.hex`
 
 ## Verification
 
@@ -47,4 +48,4 @@ Known stable verification result:
 ## Notes
 
 - Source C files are GBK encoded because of original Chinese comments. Use GBK-aware tools when editing them.
-- Build outputs are ignored by Git. Rebuild locally to regenerate firmware files.
+- Most build outputs are ignored by Git. The stable `firmware/WHEELTEC.hex` is kept separately for direct flashing.

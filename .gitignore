@@ -1,0 +1,31 @@
+# Keil build outputs
+OBJ/
+Listings/
+*.axf
+*.hex
+*.o
+*.crf
+*.d
+*.dep
+*.lst
+*.map
+*.htm
+*.lnp
+*.sct
+*.log
+
+# Keil user/workspace files
+*.uvguix.*
+*.uvoptx
+*.uvgui.*
+JLinkLog.txt
+
+# Python test cache
+__pycache__/
+*.py[cod]
+
+# Local backups/temp files
+*.bak
+*.tmp
+*.orig
+~$*
